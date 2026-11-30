@@ -63,9 +63,6 @@ export default function Header({ categories = [] }) {
           <Link href="/ranking" className="main-nav-link" onClick={close}>
             新着記事
           </Link>
-          <Link href="/compare" className="main-nav-link" onClick={close}>
-            比較
-          </Link>
           <Link href="/search" className="main-nav-link" onClick={close}>
             検索
           </Link>
