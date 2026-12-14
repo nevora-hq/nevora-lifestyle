@@ -131,7 +131,7 @@ const staticPaths = [
   "/terms",
   ...(hasCompareItems ? ["/compare"] : []),
   "/ranking",
-  "/search",
+  // /search はサイト内検索の画面で検索結果に載せないため入れない(search.js側のnoindexと連動)。
   "/category",
 ];
 

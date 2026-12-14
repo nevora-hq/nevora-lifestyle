@@ -74,6 +74,7 @@ export default function SearchPage({ posts }) {
       title="記事検索 | 生活を豊かにする総合ガイド｜NEVORA"
       description="生活を豊かにする総合ガイド｜NEVORAの記事をキーワードで検索できます。"
       canonicalPath="/search"
+      noindex
       panel
       hero={<PageHero eyebrow="Search" title="記事を検索" lead="キーワードから読みたい記事を探せます。" />}
     >
