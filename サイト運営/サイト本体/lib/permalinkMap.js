@@ -37,12 +37,15 @@ const PERMALINKS = {
   "換気扇掃除を大掃除前に始める順番": "cleaning/kitchen/range-hood-01",
   "フローリングのベタつきを拭き掃除で戻す順番": "cleaning/floor/sticky-01",
   "年末の大掃除を場所ごとに割り振る": "cleaning/year-end/room-plan-01",
+  "浴室の鏡と蛇口の白い水あかの落とし方": "cleaning/bathroom/water-stain-01",
+  "電子レンジの庫内の汚れとにおいの掃除": "cleaning/kitchen/microwave-01",
   // 洗濯
   "タオルの生乾き臭が戻る理由と干し方": "laundry/odor/towel-01",
   "洗剤を増やしても落ちない理由": "laundry/detergent/amount-01",
   "毛布を自宅の洗濯機で洗う前の確認": "laundry/bedding/blanket-01",
   "ダウンジャケットを自宅で洗う前の確認": "laundry/clothes/down-jacket-01",
   "洗濯槽の黒い汚れとにおいの掃除の頻度": "laundry/machine/tub-cleaning-01",
+  "カーテンを自宅で洗う前の確認と干し方": "laundry/curtain/home-wash-01",
   // 収納・片づけ
   "衣替えの虫食いを防ぐクローゼット収納": "storage/closet/moth-prevention-01",
   "収納の高さを見直す防災の片づけ": "storage/disaster/furniture-fall-01",
@@ -63,17 +66,21 @@ const PERMALINKS = {
   "じゃがいもと玉ねぎの常温保存と芽": "food/storage/potato-onion-01",
   "きのこを買いすぎた時の冷凍保存": "food/freezing/mushroom-01",
   "冷凍ご飯がパサつかない包み方と温め直し": "food/freezing/rice-01",
+  "土鍋の使い始めと手入れ": "food/cookware/donabe-01",
+  "白菜と大根を丸ごと買ったときの保存": "food/storage/napa-daikon-01",
   // 住まい・インテリア
   "結露は拭くより湿度で止める": "home/humidity/window-condensation-01",
   "床の底冷えをラグと敷き方で和らげる": "home/cold/floor-chill-01",
   "賃貸で壁に傷をつけずに掛ける前の確認": "home/rental/wall-hanging-01",
   "部屋ごとの照明の色の使い分け": "home/lighting/room-colors-01",
+  "水道管の凍結を防ぐ前夜の準備": "home/cold/pipe-freeze-01",
   // 生活家電
   "エアコンのフィルター掃除と消費電力": "appliances/air-conditioner/filter-01",
   "暖房の効きをサーキュレーターで整える置き方": "appliances/heating/circulator-01",
   "除湿機は方式で選ぶ": "appliances/dehumidifier/type-01",
   "加湿器の使い始めの手入れ": "appliances/humidifier/start-care-01",
   "電気ケトルの白い汚れの落とし方と頻度": "appliances/kettle/limescale-01",
+  "こたつを出す前の点検と掃除": "appliances/heating/kotatsu-01",
   // 暮らしの知恵
   "ローリングストックで続ける家庭備蓄": "tips/stockpile/rolling-stock-01",
   "備蓄は水の量から逆算する": "tips/stockpile/water-01",
@@ -84,6 +91,7 @@ const PERMALINKS = {
   "冬の静電気を減らすドアノブと服": "tips/winter/static-01",
   "使い捨てカイロの貼る貼らないと低温やけど": "tips/winter/body-warmer-01",
   "宅配便の再配達を減らす受け取り方の選び方": "tips/delivery/redelivery-01",
+  "年末のごみ出しと粗大ごみの締め切り": "tips/year-end/bulky-waste-01",
   // 睡眠・休息
   "眠りの質を上げる寝室環境の整え方": "sleep/bedroom/morning-light-01",
   "寝室の光と温度から整える眠り": "sleep/bedroom/light-temperature-01",
