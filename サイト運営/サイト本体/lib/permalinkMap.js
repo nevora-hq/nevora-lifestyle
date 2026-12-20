@@ -31,12 +31,16 @@ const PERMALINKS = {
   "朝バタバタを減らす夜のうちの家事": "chores/routine/night-prep-01",
   "帰宅後に家事が止まる日の夕方30分の順番": "chores/routine/evening-30min-01",
   "洗濯物をたたむ手間を減らす線引き": "chores/routine/folding-01",
+  "家事の分担を回数と時間で決める線引き": "chores/sharing/split-by-time-01",
+  "来客前の1時間で整える場所の順番": "chores/guests/one-hour-01",
   // 掃除
   "お風呂の黒カビを防ぐ乾かす順番": "cleaning/bathroom/black-mold-01",
   "排水口のニオイが上がってくる理由": "cleaning/drain/odor-01",
   "換気扇掃除を大掃除前に始める順番": "cleaning/kitchen/range-hood-01",
   "フローリングのベタつきを拭き掃除で戻す順番": "cleaning/floor/sticky-01",
   "年末の大掃除を場所ごとに割り振る": "cleaning/year-end/room-plan-01",
+  "トイレ掃除の場所ごとの頻度と順番": "cleaning/toilet/frequency-01",
+  "窓ガラスの拭き跡を残さない掃除の順番": "cleaning/window/streaks-01",
   "浴室の鏡と蛇口の白い水あかの落とし方": "cleaning/bathroom/water-stain-01",
   "電子レンジの庫内の汚れとにおいの掃除": "cleaning/kitchen/microwave-01",
   // 洗濯
@@ -45,6 +49,8 @@ const PERMALINKS = {
   "毛布を自宅の洗濯機で洗う前の確認": "laundry/bedding/blanket-01",
   "ダウンジャケットを自宅で洗う前の確認": "laundry/clothes/down-jacket-01",
   "洗濯槽の黒い汚れとにおいの掃除の頻度": "laundry/machine/tub-cleaning-01",
+  "シャツの襟の黄ばみを落とす前の確認": "laundry/clothes/collar-stain-01",
+  "セーターを家で洗う前の確認と平干し": "laundry/clothes/sweater-01",
   "カーテンを自宅で洗う前の確認と干し方": "laundry/curtain/home-wash-01",
   // 収納・片づけ
   "衣替えの虫食いを防ぐクローゼット収納": "storage/closet/moth-prevention-01",
@@ -52,6 +58,8 @@ const PERMALINKS = {
   "玄関にコートが溜まる上着の置き場所": "storage/entrance/coat-place-01",
   "洗面所の小物が散らかる置き方の決め方": "storage/washroom/small-items-01",
   "郵便物と書類が溜まるテーブルの置き場所": "storage/paperwork/mail-pile-01",
+  "布団を圧縮袋に入れる前の確認と置き場所": "storage/bedding/compression-bag-01",
+  "鍋とフライパンを取り出しやすくしまう置き方": "storage/kitchen/pots-pans-01",
   // 節約・家計
   "電気代を下げる順番と家庭の用途別内訳": "money/utilities/electricity-order-01",
   "冬にガス代が上がる理由とお湯の使い方": "money/utilities/gas-winter-01",
@@ -68,11 +76,13 @@ const PERMALINKS = {
   "冷凍ご飯がパサつかない包み方と温め直し": "food/freezing/rice-01",
   "土鍋の使い始めと手入れ": "food/cookware/donabe-01",
   "白菜と大根を丸ごと買ったときの保存": "food/storage/napa-daikon-01",
+  "鍋やおでんの残りを翌日に食べる保存と温め直し": "food/leftovers/nabe-oden-01",
   // 住まい・インテリア
   "結露は拭くより湿度で止める": "home/humidity/window-condensation-01",
   "床の底冷えをラグと敷き方で和らげる": "home/cold/floor-chill-01",
   "賃貸で壁に傷をつけずに掛ける前の確認": "home/rental/wall-hanging-01",
   "部屋ごとの照明の色の使い分け": "home/lighting/room-colors-01",
+  "観葉植物を冬の室内で傷めない置き場所と水やり": "home/plants/winter-care-01",
   "水道管の凍結を防ぐ前夜の準備": "home/cold/pipe-freeze-01",
   // 生活家電
   "エアコンのフィルター掃除と消費電力": "appliances/air-conditioner/filter-01",
@@ -80,6 +90,7 @@ const PERMALINKS = {
   "除湿機は方式で選ぶ": "appliances/dehumidifier/type-01",
   "加湿器の使い始めの手入れ": "appliances/humidifier/start-care-01",
   "電気ケトルの白い汚れの落とし方と頻度": "appliances/kettle/limescale-01",
+  "電気ストーブとヒーターを安全に置く場所と使い方": "appliances/heating/electric-heater-01",
   "こたつを出す前の点検と掃除": "appliances/heating/kotatsu-01",
   // 暮らしの知恵
   "ローリングストックで続ける家庭備蓄": "tips/stockpile/rolling-stock-01",
@@ -91,6 +102,7 @@ const PERMALINKS = {
   "冬の静電気を減らすドアノブと服": "tips/winter/static-01",
   "使い捨てカイロの貼る貼らないと低温やけど": "tips/winter/body-warmer-01",
   "宅配便の再配達を減らす受け取り方の選び方": "tips/delivery/redelivery-01",
+  "冬のブーツの蒸れとにおいの手入れ": "tips/winter/boots-care-01",
   "年末のごみ出しと粗大ごみの締め切り": "tips/year-end/bulky-waste-01",
   // 睡眠・休息
   "眠りの質を上げる寝室環境の整え方": "sleep/bedroom/morning-light-01",
@@ -99,6 +111,8 @@ const PERMALINKS = {
   "電気毛布と湯たんぽの使い分け": "sleep/warming/electric-blanket-01",
   "寝る前にスマホを見てしまう人の置き場所": "sleep/habits/phone-place-01",
   "昼寝を夜の眠りに響かせない長さと時刻": "sleep/habits/nap-01",
+  "冬の朝に布団から出られない人の起きる前の準備": "sleep/morning/winter-wakeup-01",
+  "夕方以降のカフェインとお酒を夜の眠りから決める": "sleep/habits/caffeine-alcohol-01",
 };
 
 // 記事slug(ファイル名から.mdを除いたもの。日付つき)から、台帳のキー(先頭の日付を除いた名前)を返す。
